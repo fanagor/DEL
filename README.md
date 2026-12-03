@@ -143,7 +143,7 @@ For **Softmax DFSTs**, the update budget stays fixed at 100,000. Within each pan
 
 ![Paired ULG and RLG heatmaps for Softmax DFST binary addition and multiplication, by hidden dimension and dataset size.](docs/assets/softmax_arithmetic.svg)
 
-The [DFST arithmetic notebook](notebooks/dfst_arithmetic.ipynb) and [Softmax arithmetic notebook](notebooks/dfst_softmax_arithmetic.ipynb) connect each cell to a specific run. A successful cap probe records the longest length tested. The [evaluation guide](docs/reference.md#evaluation) explains the search and the exact action-matching criterion.
+The [DFST arithmetic notebook](notebooks/dfst_arithmetic.ipynb) and [Softmax arithmetic notebook](notebooks/dfst_softmax_arithmetic.ipynb) connect each cell to a specific run. To compare binary addition and multiplication side by side, open the combined Softmax [ULG heatmaps](analysis_outputs/paper_figures/DFST_Softmax/arithmetic/softmax_ulg_combined.svg) or [RLG heatmaps](analysis_outputs/paper_figures/DFST_Softmax/arithmetic/softmax_rlg_combined.svg). A successful cap probe records the longest length tested. The [evaluation guide](docs/reference.md#evaluation) explains the search and the exact action-matching criterion.
 
 ### The Implicit Bias of Gradient Descent
 

@@ -39,15 +39,14 @@ python scripts/check_notebooks.py --paper --execute --timeout 180
 
 ## Figure Outputs
 
-By default, the figure notebooks save PDFs, SVGs, PNGs, and supporting tables under
-`analysis_outputs/paper_figures/`. The subdirectories group results by model and figure family.
+The figure notebooks write PDF, SVG, and PNG plots and supporting tables under `analysis_outputs/paper_figures/`. The table lists the outputs for each model and figure family.
 
 | Folder | Contents |
 |---|---|
 | `DFST/<task>/` | Generalization plots for add2, add10, mult2, mult10 or universal, plus universal run and metric tables |
 | `DFST/arithmetic/` | Combined arithmetic plots and the arithmetic metric table |
 | `DFST_Softmax/<task>/` | Generalization plots for add2, mult2 or universal, plus universal run and metric tables |
-| `DFST_Softmax/arithmetic/` | Arithmetic metric table |
+| `DFST_Softmax/arithmetic/` | Separate ULG and RLG figures comparing binary addition with binary multiplication, plus the arithmetic metric table |
 | `front_page_summary/` | Summary figure and selected-run table |
 | `training_dynamics/` | Per-task ULG and RLG figures, curve tables and settings for add2 and mult2 |
 
